@@ -6,8 +6,9 @@ This feature allows to create custom combinations of apps and audio output devic
 ## Precautions
 Requires Android 10 or later. 
 SoundMaster doesn't work on apps with strong copyright protection (example. Spotify).
-While active, SoundMaster introduces a minimal amount of audio output latency (20~50 ms), which shouldn't be much noticable in regular purposes, but is necessary to process the audio.
-If some apps lose sound output completely after SoundMaster crashes, You can just launch MixedAudio menu and unmute them as a fix. 
+While active, SoundMaster introduces a minimal amount of audio output latency (20~50 ms), which shouldn't be much noticable in regular purposes, but is necessary to process the audio. 
+
+**You must disable SoundMaster before updating ShizuTools, Switching off the device or any operation that involves abrupt termination. Otherwise, the controlled apps may become muted. If that happens, unmute them using MixedAudio menu.**
 
 
 ## How to start
