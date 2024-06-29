@@ -44,6 +44,4 @@ Controlling EQ/balance is as easy as revealing the extended controls menu, by cl
 The 'play' button we clicked previously also serves as a 'stop' button when SoundMaster is Active. Simply clicking on that button restores the control of those apps to the system volume slider.
 
 ### Removing Sliders
-To remove a slider when SoundMaster is running, open the 'Switch output device' menu and Select 'None'.
-
-When SoundMaster is not running, a 'Delete' icon is presented at the place of 'Switch output'. Tapping on that button should remove a slider.
+To remove a slider, open the 'Switch output device' menu and Select 'None'.
