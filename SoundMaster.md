@@ -4,11 +4,11 @@ This feature allows to create custom combinations of apps and audio output devic
 3. Route different apps to different audio output devices, without interference from each other
 
 ## Precautions
+Requires Android 10 or later. 
 SoundMaster doesn't work on apps with strong copyright protection (example. Spotify).
-
+While active, SoundMaster introduces a minimal amount of audio output latency (20~50 ms), which shouldn't be much noticable in regular purposes, but is necessary to process the audio.
 If some apps lose sound output completely after SoundMaster crashes, You can just launch MixedAudio menu and unmute them as a fix. 
 
-While active, SoundMaster introduces a minimal amount of audio output latency (20~50 ms). Which shouldn't be much noticable in regular purposes, but is necessary to process the audio.
 
 ## How to start
 Once you tap the "SoundMaster" menu, A new notification similar to below should arrive.
