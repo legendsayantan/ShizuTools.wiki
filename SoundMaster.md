@@ -8,7 +8,7 @@ Requires Android 10 or later.
 SoundMaster doesn't work on apps with strong copyright protection (example. Spotify).
 While active, SoundMaster introduces a minimal amount of audio output latency (20~50 ms), which shouldn't be much noticable in regular purposes, but is necessary to process the audio. 
 
-**You must disable SoundMaster before updating ShizuTools, Switching off the device or any operation that involves abrupt termination. Otherwise, the controlled apps may become muted. If that happens, unmute them using MixedAudio menu.**
+**You must [stop](https://github.com/legendsayantan/ShizuTools/wiki/SoundMaster#how-to-stop) SoundMaster before updating ShizuTools, Switching off the device or any operation that involves abrupt termination. Otherwise, the controlled apps may become muted. If that happens, unmute them using MixedAudio menu.**
 
 
 ## How to start
